@@ -1,0 +1,17 @@
+{
+  "name": "상근이의 스마트 텍스트 편집기",
+  "short_name": "스마트 텍스트 편집기",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#552244",
+  "theme_color": "#552244",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
